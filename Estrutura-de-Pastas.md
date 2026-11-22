@@ -15,8 +15,11 @@ Gestao_de_despesas_pessoais/
 ├── requirements.txt
 ├── .gitignore
 ├── data/
-│   ├── dados.json
-│   └── despesas.json
+│   └── dados.json
+├── docs/                 
+│   ├── conf.py           
+│   ├── index.rst         
+│   └── _build/html/      
 ├── src/
 │   ├── dados.py
 │   ├── despesas.py
